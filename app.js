@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
     portfolioContent.classList.add("hidden");
 
     try {
-      const response = await fetch("./public/perfil.json");
+      const response = await fetch("./perfil.json");
 
       if (!response.ok) {
         throw new Error(`Error HTTP ${response.status}: No se encontró el archivo de perfil.`);
