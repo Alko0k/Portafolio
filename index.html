@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio personal de Andres Moreno Romero - Desarrollador Web Front-End." />
+  <meta name="author" content="Andres Moreno Romero" />
+  <title>Andres Moreno Romero | Portafolio Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-wrapper">
+    
+    <!-- ESTADO DE CARGA -->
+    <div id="loading-state" class="state-container" role="status" aria-live="polite">
+      <div class="spinner"></div>
+      <p>Cargando información del perfil...</p>
+    </div>
+
+    <!-- ESTADO DE ERROR -->
+    <div id="error-state" class="state-container hidden" role="alert">
+      <h2>No se pudo cargar el portafolio</h2>
+      <p id="error-message">Ocurrió un problema al obtener los datos del archivo JSON.</p>
+      <button id="retry-btn" class="btn-primary">Reintentar</button>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL (10 ELEMENTOS) -->
+    <div id="portfolio-content" class="portfolio-container hidden">
+      
+      <!-- BARRA SUPERIOR -->
+      <header class="navbar">
+        <!-- 1. Marca personal -->
+        <a href="#" id="brand-name" class="brand">ANDRESMORENO.DEV</a>
+
+        <!-- 2. Menú de navegación -->
+        <nav id="nav-menu" class="nav-links" aria-label="Navegación principal">
+          <a href="#">INICIO</a>
+          <span class="separator">/</span>
+          <a href="#">SERVICIOS</a>
+          <span class="separator">/</span>
+          <a id="nav-contact" href="#" target="_blank" rel="noopener noreferrer">CONTACTO</a>
+        </nav>
+
+        <!-- Acciones derecha (3. LinkedIn + Botón hamburguesa móvil) -->
+        <div class="nav-actions">
+          <a id="linkedin-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-linkedin">
+            LINKEDIN
+          </a>
+          <button id="menu-toggle" class="hamburger-btn" aria-label="Abrir menú" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- SECCIÓN HERO -->
+      <main class="hero-grid">
+        
+        <!-- COLUMNA IZQUIERDA (Desktop) / SUPERIOR (Tablet y Móvil) -->
+        <section class="hero-left">
+          <!-- 4. Estado y ciudad -->
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            <span id="profile-status">DISPONIBLE · BOGOTÁ, COLOMBIA</span>
+          </div>
+
+          <!-- 5. Titular principal (H1 único) -->
+          <h1 class="hero-title">
+            HOLA,<br />
+            SOY <span id="profile-name">ANDRES MORENO ROMERO</span>.
+          </h1>
+
+          <!-- 6. Skills principales (Exactamente 3 etiquetas) -->
+          <div class="skills-section">
+            <p class="skills-label">SKILLS PRINCIPALES</p>
+            <ul id="skills-list" class="skills-list">
+              <!-- Se llenan desde JSON -->
+            </ul>
+          </div>
+
+          <!-- 10. Botón de contacto (WhatsApp) -->
+          <a id="whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            CONTÁCTAME
+          </a>
+        </section>
+
+        <!-- COLUMNA CENTRAL (7. Imagen anclada a la base) -->
+        <section class="hero-center">
+          <div class="image-frame">
+            <img id="profile-image" src="" alt="Foto de perfil" />
+          </div>
+        </section>
+
+        <!-- COLUMNA DERECHA (Desktop) / INFERIOR (Tablet y Móvil) -->
+        <section class="hero-right">
+          <!-- 8. Descripción breve -->
+          <p id="profile-description" class="hero-description">
+            <!-- Se llena desde JSON -->
+          </p>
+
+          <!-- 9. Botón de proyectos -->
+          <a href="#" class="btn-primary">
+            VER MIS PROYECTOS
+          </a>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

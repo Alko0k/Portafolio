@@ -1,0 +1,12 @@
+{
+  "marca": "ANDRESMORENO.DEV",
+  "estado": "DISPONIBLE · BOGOTÁ, COLOMBIA",
+  "nombre": "ANDRES MORENO ROMERO",
+  "skills": ["HTML", "CSS", "JAVASCRIPT"],
+  "descripcion": "Ingeniero de Software en formación en el Politécnico Grancolombiano desde Bogotá, Colombia. Enfocado en el desarrollo web Front-End y en construir soluciones tecnológicas claras, funcionales y escalables.",
+  "linkedinUrl": "https://www.linkedin.com/in/andres-moreno-romero/",
+  "whatsappNumero": "573013366688",
+  "whatsappMensaje": "Hola, vi tu portafolio y quiero contactarte",
+  "imagenUrl": "./public/avatar.png",
+  "imagenAlt": "Foto de perfil de Andres Moreno Romero"
+}
